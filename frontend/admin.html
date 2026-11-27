@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Админ-панель — GameVault</title>
+  <link rel="icon" href="assets/icons/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+  <div class="admin-body">
+    <aside class="sidebar">
+      <p class="eyebrow">Разделы</p>
+      <nav>
+        <button class="side-link is-active" type="button" data-section="dashboard">Обзор</button>
+        <button class="side-link" type="button" data-section="games">Игры</button>
+        <button class="side-link" type="button" data-section="genres">Жанры</button>
+        <button class="side-link" type="button" data-section="users">Пользователи</button>
+        <button class="side-link" type="button" data-section="reviews">Отзывы</button>
+      </nav>
+    </aside>
+    <main class="admin-main">
+      <div class="admin-top">
+        <div>
+          <p class="eyebrow">Административная панель</p>
+          <h1 id="admin-title">Обзор</h1>
+        </div>
+        <div id="admin-user"></div>
+      </div>
+      <div id="admin-content"></div>
+    </main>
+  </div>
+  <div class="modal" id="editor" hidden>
+    <div class="modal-card">
+      <h2 id="editor-title">Форма</h2>
+      <form id="editor-form"></form>
+    </div>
+  </div>
+  <div class="modal" id="confirm" hidden>
+    <div class="modal-card">
+      <h2>Подтверждение</h2>
+      <p id="confirm-text"></p>
+      <div class="row-actions">
+        <button class="button button-danger" type="button" id="confirm-yes">Удалить</button>
+        <button class="button button-ghost" type="button" id="confirm-no">Отмена</button>
+      </div>
+    </div>
+  </div>
+  <div id="toast" class="toast" hidden></div>
+  <script type="module" src="js/admin.js"></script>
+</body>
+</html>

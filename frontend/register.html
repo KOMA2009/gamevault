@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Регистрация — GameVault</title>
+  <link rel="icon" href="assets/icons/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/auth.css">
+</head>
+<body>
+  <header class="header" data-header></header>
+  <main class="auth-shell">
+    <p class="eyebrow">Аккаунт</p>
+    <h1>Регистрация</h1>
+    <form id="register-form" class="form-card">
+      <div class="alert alert-error" data-form-error hidden></div>
+      <label>Имя<input name="name" required minlength="2" maxlength="60" autocomplete="name"></label>
+      <label>Email<input name="email" type="email" required autocomplete="email"></label>
+      <label>Пароль<input name="password" type="password" required minlength="8" maxlength="72" autocomplete="new-password"></label>
+      <label>Повтор пароля<input name="passwordRepeat" type="password" required minlength="8" maxlength="72" autocomplete="new-password"></label>
+      <p class="muted">Минимум 8 символов, хотя бы одна буква и одна цифра. Роль назначает только сервер.</p>
+      <button class="button button-primary" type="submit">Создать аккаунт</button>
+    </form>
+    <p class="switch-auth">Уже есть аккаунт? <a href="login.html">Войти</a></p>
+  </main>
+  <footer class="footer" data-footer></footer>
+  <script type="module" src="js/auth.js"></script>
+</body>
+</html>

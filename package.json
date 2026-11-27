@@ -1,0 +1,14 @@
+{
+  "name": "gamevault",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Каталог компьютерных игр GameVault: frontend, REST API, PostgreSQL и Prisma.",
+  "scripts": {
+    "dev": "npm --prefix backend run dev",
+    "start": "npm --prefix backend start",
+    "test": "npm --prefix backend test",
+    "db:generate": "npm --prefix backend run prisma:generate",
+    "db:migrate": "npm --prefix backend run prisma:deploy",
+    "db:seed": "npm --prefix backend run prisma:seed"
+  }
+}

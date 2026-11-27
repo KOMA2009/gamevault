@@ -1,0 +1,126 @@
+/* Стили только главной страницы. Остальные страницы этот файл не подключают. */
+.home {
+  --bg: #030207;
+  --bg-soft: #08050e;
+  --surface: #0c0813;
+  --line: #21172e;
+  --text: #f5f3fa;
+  --muted: #a39aaf;
+  --accent: #9870c8;
+  --accent-2: #526dad;
+  --accent-soft: rgba(152, 112, 200, 0.16);
+  color: #f5f3fa;
+  background:
+    radial-gradient(820px 460px at 88% -8%, rgba(152, 112, 200, 0.2), transparent 62%),
+    radial-gradient(640px 420px at -12% 8%, rgba(82, 109, 173, 0.16), transparent 58%),
+    #030207;
+}
+
+.home .header {
+  background: rgba(3, 2, 7, 0.88);
+  border-bottom-color: #21172e;
+}
+
+.home .hero {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  border-color: #21172e;
+  background: #08050e;
+  box-shadow: 0 0 72px rgba(152, 112, 200, 0.12);
+}
+
+.home .hero::before,
+.home .hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.home .hero::before {
+  background:
+    radial-gradient(460px 300px at 18% 28%, rgba(152, 112, 200, 0.38), transparent 70%),
+    radial-gradient(420px 280px at 78% 36%, rgba(82, 109, 173, 0.34), transparent 68%),
+    radial-gradient(260px 180px at 52% 88%, rgba(152, 112, 200, 0.16), transparent 72%);
+}
+
+.home .hero::after {
+  background-image:
+    radial-gradient(1.2px 1.2px at 8% 24%, rgba(245, 243, 250, 0.85), transparent 60%),
+    radial-gradient(1px 1px at 18% 72%, rgba(245, 243, 250, 0.45), transparent 60%),
+    radial-gradient(1.4px 1.4px at 31% 18%, rgba(245, 243, 250, 0.7), transparent 60%),
+    radial-gradient(1px 1px at 44% 58%, rgba(245, 243, 250, 0.35), transparent 60%),
+    radial-gradient(1.2px 1.2px at 63% 22%, rgba(245, 243, 250, 0.75), transparent 60%),
+    radial-gradient(1px 1px at 74% 68%, rgba(245, 243, 250, 0.4), transparent 60%),
+    radial-gradient(1.3px 1.3px at 88% 30%, rgba(245, 243, 250, 0.8), transparent 60%),
+    radial-gradient(1px 1px at 92% 78%, rgba(245, 243, 250, 0.4), transparent 60%);
+}
+
+.home .hero > * { position: relative; z-index: 1; }
+
+.home .eyebrow { color: #cbb6e4; }
+.home .hero h1,
+.home .section-head h2 { color: #f5f3fa; }
+.home .hero p,
+.home .section-head p { color: #a39aaf; }
+
+.home .button-primary {
+  background: linear-gradient(135deg, #9870c8, #526dad);
+  color: #f5f3fa;
+  box-shadow: 0 0 22px rgba(152, 112, 200, 0.32);
+}
+
+.home .button-ghost {
+  color: #f5f3fa;
+  border-color: #21172e;
+  background: rgba(12, 8, 19, 0.45);
+}
+
+.home .hero-panel {
+  background: rgba(3, 2, 7, 0.42);
+  border-color: #21172e;
+  box-shadow: inset 0 0 24px rgba(82, 109, 173, 0.12);
+}
+
+.home .hero-stat strong { color: #f5f3fa; }
+.home .hero-stat span { color: #a39aaf; }
+
+.home .section-head a { color: #cbb6e4; }
+
+.home .game-card,
+.home .genre-card {
+  background: #0c0813;
+  border-color: #21172e;
+}
+
+.home .game-card:hover,
+.home .genre-card:hover {
+  border-color: rgba(152, 112, 200, 0.72);
+  box-shadow: 0 0 22px rgba(152, 112, 200, 0.16);
+}
+
+.home .game-card-body h3,
+.home .genre-card strong { color: #f5f3fa; }
+.home .game-card-body p,
+.home .genre-card span,
+.home .genre-card p { color: #a39aaf; }
+
+.home .chip { background: rgba(152, 112, 200, 0.16); color: #efe7f8; }
+.home .rating { background: rgba(82, 109, 173, 0.22); color: #f5f3fa; }
+
+.home .favorite-toggle {
+  border-color: #21172e;
+  background: rgba(3, 2, 7, 0.82);
+  color: #f5f3fa;
+}
+
+.home .footer {
+  border-top-color: #21172e;
+  color: #a39aaf;
+}
+
+@media (max-width: 640px) {
+  .home .hero { padding: 22px; }
+  .home .hero-actions { flex-wrap: wrap; }
+}

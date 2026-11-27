@@ -1,0 +1,5 @@
+.auth-shell h1 { margin: 8px 0 18px; font-size: 34px; }
+.auth-shell p { color: var(--muted); }
+.auth-shell form { display: grid; gap: 14px; }
+.switch-auth { margin-top: 16px; }
+.switch-auth a { color: #b7c4ff; }

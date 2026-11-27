@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GameVault — каталог компьютерных игр</title>
+  <link rel="icon" href="assets/icons/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/home.css">
+</head>
+<body class="home">
+  <header class="header" data-header></header>
+  <main class="page">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Каталог компьютерных игр</p>
+        <h1>Все любимые миры в одном хранилище</h1>
+        <p>Ищите игры, смотрите оценки и оставляйте отзывы. Каталог, жанры и статистика приходят из базы данных через REST API.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="catalog.html">Открыть каталог</a>
+          <a class="button button-ghost" href="register.html">Создать аккаунт</a>
+        </div>
+      </div>
+      <div class="hero-panel" id="hero-stats">
+        <div class="hero-stat"><strong id="stat-games">—</strong><span>игр в каталоге</span></div>
+        <div class="hero-stat"><strong id="stat-genres">—</strong><span>жанров</span></div>
+        <div class="hero-stat"><strong id="stat-reviews">—</strong><span>отзывов игроков</span></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <h2>Популярные игры</h2>
+          <p>Сортировка по числу отзывов.</p>
+        </div>
+        <a href="catalog.html?sortBy=popular">Смотреть все</a>
+      </div>
+      <div id="popular" class="grid"></div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <h2>Последние добавленные</h2>
+          <p>Игры, которые недавно появились в каталоге.</p>
+        </div>
+      </div>
+      <div id="latest" class="grid"></div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <h2>Популярные жанры</h2>
+          <p>Количество игр считается по данным из базы.</p>
+        </div>
+      </div>
+      <div id="genres" class="genre-grid"></div>
+    </section>
+  </main>
+  <footer class="footer" data-footer></footer>
+  <script type="module" src="js/home.js"></script>
+</body>
+</html>

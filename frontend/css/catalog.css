@@ -1,0 +1,2 @@
+.catalog-layout { display: grid; gap: 8px; }
+.result-line { color: var(--muted); min-height: 24px; }

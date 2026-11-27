@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Каталог — GameVault</title>
+  <link rel="icon" href="assets/icons/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/catalog.css">
+</head>
+<body>
+  <header class="header" data-header></header>
+  <main class="page catalog-layout">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Каталог</p>
+        <h1>Все игры</h1>
+      </div>
+    </div>
+    <form id="filters" class="filters">
+      <label>Поиск<input name="search" type="search" placeholder="Название игры"></label>
+      <label>Жанр<select name="genre"><option value="">Все жанры</option></select></label>
+      <label>Платформа<select name="platform"><option value="">Все платформы</option></select></label>
+      <label>Год<input name="releaseYear" type="number" min="1970" max="2030" placeholder="Любой"></label>
+      <label>Сортировка
+        <select name="sort">
+          <option value="createdAt:desc">Сначала новые</option>
+          <option value="createdAt:asc">Сначала старые</option>
+          <option value="title:asc">По названию</option>
+          <option value="releaseYear:desc">Год: новые</option>
+          <option value="releaseYear:asc">Год: старые</option>
+          <option value="rating:desc">Оценка: выше</option>
+          <option value="popular:desc">Популярные</option>
+        </select>
+      </label>
+    </form>
+    <p class="result-line" id="result-line"></p>
+    <div id="catalog" class="grid catalog-grid"></div>
+    <div class="pager" id="pager"></div>
+  </main>
+  <footer class="footer" data-footer></footer>
+  <script type="module" src="js/catalog.js"></script>
+</body>
+</html>
